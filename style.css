@@ -1,0 +1,81 @@
+#parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+
+#sub{
+    position: absolute;
+    height: 100%;
+    width: 60%;
+    top: 0%;
+    left: 0%;
+    background-image: url(img/bg-slides-1.png);
+    background-size: cover;
+}
+
+#logo{
+    position: absolute;
+    height: 48%;
+    top: 8%;
+    left: 7%;
+}
+#par{
+    position: absolute;
+    bottom: 15%;
+    left: 7%;
+    color: white;
+}
+#sub1{
+    position: absolute;
+    height: 100%;
+    width: 40%;
+    right: 0%;
+    top: 0;
+}
+#logo1{
+    position: absolute;
+    height: 15%;
+    left: 15%;
+    top: 10%;
+}
+#par1{
+    position: absolute;
+    height: 25%;
+    left: 38%;
+    top: 27%;
+    
+}
+#par2{
+    position: absolute;
+    height: 20%;
+    left: 25%;
+    top: 32%;
+}
+#myform{
+    position: absolute;
+    height: 10%;
+    left: 15%;
+    top: 40%;
+}
+input{
+    width: 380px;
+    padding: 8px;
+    background-color: aliceblue;
+    border: 0;
+    outline: none;
+}
+button{
+    width: 400px;
+    padding: 12px;
+    background-color: red;
+    border: 0;
+    color: white;
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+    color: blue;
+}
